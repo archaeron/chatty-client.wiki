@@ -15,4 +15,9 @@ data User = User
         userName :: String,
         userEmail :: String
     }
+
+data Message =
+      TextMessage
+    | CodeMessage
+    | FormulaMessage
 ```
