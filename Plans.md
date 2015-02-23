@@ -7,3 +7,4 @@
 - Search
 - Webhooks
 - Encryption
+- Usable with a touchscreen
