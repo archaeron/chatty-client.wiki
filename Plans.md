@@ -1,9 +1,9 @@
-Formulas
-Code
-Plugins
-GIF
-Emoji
-Fileupload
-Search
-Webhooks
-Encryption
+- Formulas
+- Code
+- Plugins
+- GIF
+- Emoji
+- Fileupload
+- Search
+- Webhooks
+- Encryption
