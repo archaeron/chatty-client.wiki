@@ -12,7 +12,7 @@ data Group = Group
 
 data User = User
     {
-        userName :: String
-      , userEmail :: String
+        userName :: String,
+        userEmail :: String
     }
 ```
